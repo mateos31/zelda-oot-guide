@@ -1,0 +1,148 @@
+import type { OcarinaSong } from '../types/guide';
+
+export const OCARINA_SONGS: OcarinaSong[] = [
+  {
+    id: 'song-01',
+    name: "Zelda's Lullaby",
+    category: 'Regular',
+    notes: ['C-Left', 'C-Up', 'C-Right', 'C-Left', 'C-Up', 'C-Right'],
+    learnedAt: 'Hyrule Castle Courtyard',
+    taughtBy: 'Impa',
+    effect:
+      'Ativa brasões da Família Real (Triforce), abre cachoeiras reais, conserta placas quebradas e faz aparecer fadas em Gossip Stones.',
+    chapterSlug: 'ch-03-hyrule-castle',
+    staffColor: '#4A6FA5',
+  },
+  {
+    id: 'song-02',
+    name: "Epona's Song",
+    category: 'Regular',
+    notes: ['C-Up', 'C-Left', 'C-Right', 'C-Up', 'C-Left', 'C-Right'],
+    learnedAt: 'Lon Lon Ranch',
+    taughtBy: 'Malon',
+    effect:
+      'Chama sua égua Epona em áreas abertas quando adulto e faz vacas fornecerem Lon Lon Milk gratuitamente se você tiver uma Empty Bottle.',
+    chapterSlug: 'ch-03-hyrule-castle',
+    staffColor: '#B5653B',
+  },
+  {
+    id: 'song-03',
+    name: "Saria's Song",
+    category: 'Regular',
+    notes: ['C-Down', 'C-Right', 'C-Left', 'C-Down', 'C-Right', 'C-Left'],
+    learnedAt: 'Sacred Forest Meadow',
+    taughtBy: 'Saria',
+    effect:
+      'Permite conversar telepaticamente com Saria e Navi para dicas de rumo, além de animar Darunia em Goron City e agradar o Skull Kid.',
+    chapterSlug: 'ch-04-kakariko-forest',
+    staffColor: '#2E7D47',
+  },
+  {
+    id: 'song-04',
+    name: "Sun's Song",
+    category: 'Regular',
+    notes: ['C-Right', 'C-Down', 'C-Up', 'C-Right', 'C-Down', 'C-Up'],
+    learnedAt: 'Royal Family Tomb (Graveyard)',
+    taughtBy: 'Inscrição dos Irmãos Compositores',
+    effect:
+      'Alterna instantaneamente entre o Dia e a Noite, além de paralisar ReDeads e Gibdos ao seu redor por alguns segundos preciosos.',
+    chapterSlug: 'ch-04-kakariko-forest',
+    staffColor: '#C58F1E',
+  },
+  {
+    id: 'song-05',
+    name: 'Song of Time',
+    category: 'Regular',
+    notes: ['C-Right', 'A', 'C-Down', 'C-Right', 'A', 'C-Down'],
+    learnedAt: 'Hyrule Field (Ponte do Castelo)',
+    taughtBy: 'Princess Zelda (visão)',
+    effect:
+      'Abre a Door of Time no Temple of Time e move ou materializa os blocos azuis do Tempo marcados com o símbolo da porta.',
+    chapterSlug: 'ch-07-jabu-jabu',
+    staffColor: '#2B5B84',
+  },
+  {
+    id: 'song-06',
+    name: 'Song of Storms',
+    category: 'Regular',
+    notes: ['A', 'C-Down', 'C-Up', 'A', 'C-Down', 'C-Up'],
+    learnedAt: 'Kakariko Windmill',
+    taughtBy: 'Guru-Guru (Homem do Moinho)',
+    effect:
+      'Invoca uma tempestade torrencial: drena o poço de Kakariko no passado, rega Magic Beans para dar fadas e revela grutas secretas.',
+    chapterSlug: 'ch-08-hero-awakening',
+    staffColor: '#5B5F97',
+  },
+  {
+    id: 'song-07',
+    name: 'Minuet of Forest',
+    category: 'Warp',
+    notes: ['A', 'C-Up', 'C-Left', 'C-Right', 'C-Left', 'C-Right'],
+    learnedAt: 'Sacred Forest Meadow',
+    taughtBy: 'Sheik',
+    effect:
+      'Teletransporta Link instantaneamente para o pedestal diante da entrada do Forest Temple em Sacred Forest Meadow.',
+    chapterSlug: 'ch-08-hero-awakening',
+    staffColor: '#277A43',
+  },
+  {
+    id: 'song-08',
+    name: 'Bolero of Fire',
+    category: 'Warp',
+    notes: ['C-Down', 'A', 'C-Down', 'A', 'C-Right', 'C-Down', 'C-Right', 'C-Down'],
+    learnedAt: 'Death Mountain Crater',
+    taughtBy: 'Sheik',
+    effect:
+      'Teletransporta Link para o pedestal central dentro da Death Mountain Crater (também útil como criança para plantar um Magic Bean!).',
+    chapterSlug: 'ch-10-fire-temple',
+    staffColor: '#B02E24',
+  },
+  {
+    id: 'song-09',
+    name: 'Serenade of Water',
+    category: 'Warp',
+    notes: ['A', 'C-Down', 'C-Right', 'C-Right', 'C-Left'],
+    learnedAt: 'Ice Cavern',
+    taughtBy: 'Sheik',
+    effect:
+      'Teletransporta Link para a pequena ilha central de Lake Hylia, bem acima da entrada submersa do Water Temple.',
+    chapterSlug: 'ch-11-water-temple',
+    staffColor: '#1E69A6',
+  },
+  {
+    id: 'song-10',
+    name: 'Requiem of Spirit',
+    category: 'Warp',
+    notes: ['A', 'C-Down', 'A', 'C-Right', 'C-Down', 'A'],
+    learnedAt: 'Desert Colossus',
+    taughtBy: 'Sheik',
+    effect:
+      'Teletransporta Link (criança ou adulto) diretamente para o Desert Colossus em frente ao Spirit Temple, poupando cruzar o deserto.',
+    chapterSlug: 'ch-13-spirit-temple',
+    staffColor: '#C47727',
+  },
+  {
+    id: 'song-11',
+    name: 'Nocturne of Shadow',
+    category: 'Warp',
+    notes: ['C-Left', 'C-Right', 'C-Right', 'A', 'C-Left', 'C-Right', 'C-Down'],
+    learnedAt: 'Kakariko Village (após Forest, Fire e Water Temple)',
+    taughtBy: 'Sheik',
+    effect:
+      'Teletransporta Link para a plataforma elevada nos fundos do Graveyard, único caminho para entrar no Shadow Temple.',
+    chapterSlug: 'ch-12-shadow-temple',
+    staffColor: '#6D3E8C',
+  },
+  {
+    id: 'song-12',
+    name: 'Prelude of Light',
+    category: 'Warp',
+    notes: ['C-Up', 'C-Right', 'C-Up', 'C-Right', 'C-Left', 'C-Up'],
+    learnedAt: 'Temple of Time (após completar o Forest Temple)',
+    taughtBy: 'Sheik',
+    effect:
+      'Teletransporta Link diretamente para dentro do Temple of Time, facilitando alternar entre Jovem Link e Adult Link a qualquer momento.',
+    chapterSlug: 'ch-10-fire-temple',
+    staffColor: '#B89128',
+  },
+];
